@@ -1,0 +1,4 @@
+br\com\gabriel\inventory\model\Produto.class
+br\com\gabriel\inventory\repository\ProdutoDAO.class
+br\com\gabriel\inventory\Main.class
+br\com\gabriel\inventory\repository\ConnectionFactory.class
